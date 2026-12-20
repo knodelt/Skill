@@ -1,20 +1,16 @@
-# SKILL. — Become Someone
+# SKILL. — Ashford
 
-Ein charaktergetriebenes Life-RPG in Ashford. Fähigkeiten entstehen durch Handlungen; Talententscheidungen verändern Aktivitäten und Möglichkeiten dauerhaft.
+Version 0.3: animiertes, charaktergetriebenes Life-RPG. Der Talentbaum bleibt das Herz des Spiels; die Hauptansicht ist jetzt eine interaktive Szene statt eines Dashboards.
 
-## Version 0.2 — Talentatlas
-- Talentbaum als Startseite mit acht farblich unterscheidbaren Zweigen und 40 Talentknoten (maximal 24 pro Spielstand)
-- Pro Zweig eine Grundlage, zwei alternative Spezialisierungen und zwei zugehörige Meisterschaften
-- Zwei Startpunkte, danach ein Talentpunkt je Fähigkeitsaufstieg; Spezialisierungen schließen den Gegenpfad dauerhaft aus und erfordern Bestätigung
-- Tap auf dem Smartphone, Hover und Klick am Desktop zeigen Voraussetzungen, Kosten, Vorteile und Konsequenzen
-- 34 Aktivitäten, davon 16 erst durch Meisterschaften freischaltbar; tatsächliche Änderungen an XP, Lohn, Zeit, Energie, Kosten, Hunger und Ruf
-- Bestehende Stadtviertel, Begegnungen, Karrierepfade, Tagesablauf und Chronik bleiben erhalten
-- Browserlokale Spielstände aus 0.1 werden übernommen
+- Acht Fähigkeitszweige mit 40 Talentknoten, dauerhaften Spezialisierungen, zwei Startpunkten und XP-basierten weiteren Punkten.
+- Jedes neu gelernte Talent löst sofort eine passende Begegnung aus. Training führt ebenfalls zu Begegnungen.
+- Acht erste Begegnungen und acht Folgebegegnungen bei gewonnenem Vertrauen; Beziehungen wirken auf Erfolgschancen und Belohnungen.
+- Interaktive rundenbasierte Kämpfe mit angekündigten Angriffen, Angriff, Deckung, Ausweichen und Rückzug. Niederlagen können Verletzungen verursachen, die nachwirken.
+- Prozedural gezeichnete animierte Pixel-Stadt mit Regen/Nebel, Tageszeit, Figuren, Treffer- und Lernanimationen; kurze synthetische Soundeffekte.
+- Chronik und browserlokale Speicherung unter dem bisherigen Schlüssel. Die alte Karriere- und Stadtviertel-Listenoberfläche ist in dieser Version nicht zugänglich; vorhandene Daten bleiben erhalten.
 
 ## Starten
-`index.html` in einem Browser öffnen. Für Cloudflare Pages: Repository verbinden, Framework None, kein Build-Befehl, Ausgabeverzeichnis `.`. Alternativ einen statischen Webserver nutzen. Keine API-Schlüssel erforderlich.
+`index.html` im Browser öffnen; Cloudflare Pages: Framework None, kein Build-Befehl, Ausgabeverzeichnis `.`.
 
 ## Tests
-JavaScript-Simulation: alle 16 Spezialisierungs-/Meisterschaftspfade, gegenseitige Ausschlüsse, Spezialaktivitäten, Energie- und XP-Modifikatoren und Übernahme alter Spielstände geprüft. Ein visueller Test in Safari/Chrome und die Live-Deployment-Prüfung stehen aus.
-
-Die Balance ist vorläufig. Die Stadt bleibt eine textbasierte Simulation; dynamische NPC-Beziehungen und komplexere langfristige Weltfolgen sind nächste Entwicklungsschritte.
+JS-Syntax und simulierte Spiellogik geprüft: alle acht Einstiegszweige, Startpunkte, Talent-Ausschlüsse, Kampfgewinn/Niederlage, Folgebegegnung, Verletzung und Erholung. Reale Browserdarstellung, Touchbedienung und Live-Deployment sind noch nicht verifiziert. Weitere Storyvarianten und Balance sind offen.
