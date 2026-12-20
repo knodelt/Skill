@@ -1,19 +1,20 @@
 # SKILL. — Become Someone
 
-Ein charaktergetriebenes Life-RPG in der fiktiven Stadt Ashford. Fähigkeiten entstehen durch Handlungen und öffnen neue Aufträge, Orte und Karrierepfade.
+Ein charaktergetriebenes Life-RPG in Ashford. Fähigkeiten entstehen durch Handlungen; Talententscheidungen verändern Aktivitäten und Möglichkeiten dauerhaft.
 
-## Prototyp 0.1
-- Acht Fähigkeiten mit XP, steigenden Levelanforderungen und Disziplinbonus
-- Vier Stadtviertel mit Freischaltbedingungen
-- 18 Aktivitäten inklusive Arbeit, Training und Erholung
-- Zeit, Geld, Energie, Sättigung, Ruf und Zimmerkosten
-- Zwei Begegnungen mit Entscheidungen und Konsequenzen
-- Vier gründbare Karrierepfade mit täglichem Einkommen
-- Journal, Meilensteine, lokaler Spielstand
-- Responsive, eigenständige HTML-Datei ohne externe Abhängigkeiten
+## Version 0.2 — Talentatlas
+- Talentbaum als Startseite mit acht farblich unterscheidbaren Zweigen und 40 Talentknoten (maximal 24 pro Spielstand)
+- Pro Zweig eine Grundlage, zwei alternative Spezialisierungen und zwei zugehörige Meisterschaften
+- Zwei Startpunkte, danach ein Talentpunkt je Fähigkeitsaufstieg; Spezialisierungen schließen den Gegenpfad dauerhaft aus und erfordern Bestätigung
+- Tap auf dem Smartphone, Hover und Klick am Desktop zeigen Voraussetzungen, Kosten, Vorteile und Konsequenzen
+- 34 Aktivitäten, davon 16 erst durch Meisterschaften freischaltbar; tatsächliche Änderungen an XP, Lohn, Zeit, Energie, Kosten, Hunger und Ruf
+- Bestehende Stadtviertel, Begegnungen, Karrierepfade, Tagesablauf und Chronik bleiben erhalten
+- Browserlokale Spielstände aus 0.1 werden übernommen
 
 ## Starten
-`index.html` in einem Browser öffnen. Für Cloudflare Pages: Repository verbinden, Framework None, kein Build-Befehl, Ausgabeverzeichnis `.`. Alternativ einen beliebigen statischen Webserver nutzen. Keine API-Schlüssel erforderlich.
+`index.html` in einem Browser öffnen. Für Cloudflare Pages: Repository verbinden, Framework None, kein Build-Befehl, Ausgabeverzeichnis `.`. Alternativ einen statischen Webserver nutzen. Keine API-Schlüssel erforderlich.
 
-## Vision
-Handlung → Erfahrung → neue Fähigkeiten → neue Möglichkeiten → Konsequenzen. Kein reiner Clicker: langfristig individuelle NPC-Beziehungen, dynamische Ereignisse, kombinierte Spezialisierungen, rivalisierende Figuren, Stadtökonomie und verzweigte Geschichten. Im aktuellen Prototyp ist die Stadt eine textbasierte Simulation mit illustriertem Dashboard, keine frei begehbare 3D-Welt. Speicherstände liegen nur im jeweiligen Browser. Die Balance ist vorläufig.
+## Tests
+JavaScript-Simulation: alle 16 Spezialisierungs-/Meisterschaftspfade, gegenseitige Ausschlüsse, Spezialaktivitäten, Energie- und XP-Modifikatoren und Übernahme alter Spielstände geprüft. Ein visueller Test in Safari/Chrome und die Live-Deployment-Prüfung stehen aus.
+
+Die Balance ist vorläufig. Die Stadt bleibt eine textbasierte Simulation; dynamische NPC-Beziehungen und komplexere langfristige Weltfolgen sind nächste Entwicklungsschritte.
