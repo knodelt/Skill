@@ -10,3 +10,5 @@ Use-XP mit steigenden Kosten, Mentoren ab Vertrauen 3, Geld und Energie sind beg
 
 ## Technik
 ES-Module, Canvas 2D, WebAudio, Touch/Keyboard/Maus, statische Auslieferung, versioniertes lokales Save. Alter Text-RPG-Save bleibt unter altem Schlüssel unberührt, da Weltposition und Kampagnenmodell inkompatibel sind. Debug und Testkonsole. Keine Behauptung über 60 FPS oder Browserkompatibilität ohne Messung.
+
+Training findet auf der Karte statt: Ivo lässt Kisten umsetzen, Mara schickt dich zu Nachbarn, Eli lässt zwei Leuchten vergleichen. Erst nach Rückmeldung gibt es XP und Lohn. Aufgaben sind abbrechbar und bleiben beim Speichern erhalten.

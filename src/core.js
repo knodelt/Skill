@@ -1,6 +1,6 @@
 export const KEY='skill-world-save';export const VERSION=1;
 export const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
-export function fresh(){return {version:VERSION,x:340,y:500,time:480,energy:100,money:35,heat:0,injury:0,rep:0,skills:{body:1,mind:1,social:1,tech:1,biz:1,street:1,focus:1,art:1},xp:{},points:2,talents:[],stage:0,relations:{},history:[]}}
+export function fresh(){return {version:VERSION,x:340,y:500,time:480,energy:100,money:35,heat:0,injury:0,rep:0,skills:{body:1,mind:1,social:1,tech:1,biz:1,street:1,focus:1,art:1},xp:{},points:2,talents:[],stage:0,task:null,relations:{},history:[]}}
 export function migrate(raw){const base=fresh();if(!raw||typeof raw!=='object'||raw.version!==VERSION)return base;return {...base,...raw,skills:{...base.skills,...raw.skills}}}
 export function load(){try{return migrate(JSON.parse(localStorage.getItem(KEY)))}catch{return fresh()}}
 export function save(s){try{localStorage.setItem(KEY,JSON.stringify(s));return true}catch{return false}}

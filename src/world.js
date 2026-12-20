@@ -1,13 +1,13 @@
-import {clamp} from './core.js';import {npcPos} from './skills.js';import {npcs} from '../data/npcs.js';
+import {clamp} from './core.js';import {npcPos} from './skills.js';import {npcs} from '../data/npcs.js';import {taskStep} from './tasks.js';
 export const W=1500,H=1050;
 export const buildings=[{x:70,y:60,w:350,h:235,name:'MIETSHÄUSER',tone:'#9d7965'},{x:530,y:60,w:300,h:235,name:'MARAS LADEN',tone:'#a68a64'},{x:980,y:65,w:440,h:330,name:'ASHFORD DEPOT',tone:'#927361'},{x:80,y:740,w:350,h:220,name:'WERKSTATT',tone:'#7c8277'},{x:600,y:760,w:280,h:220,name:'SOUTH END',tone:'#aa876d'},{x:1100,y:740,w:310,h:220,name:'LAGER',tone:'#877c70'}];
 export const spots=[{id:'gate',name:'Depot · Zugang',x:1170,y:425},{id:'evidence',name:'Abrechnung abholen',x:1320,y:425},{id:'rest',name:'Bank · Ausruhen',x:550,y:675}];
 export function walkable(x,y){return x>16&&y>16&&x<W-16&&y<H-16&&!buildings.some(b=>x>b.x-12&&x<b.x+b.w+12&&y>b.y-12&&y<b.y+b.h+12)}
 export function move(s,x,y,dt){let n=Math.hypot(x,y);if(n>1){x/=n;y/=n}let speed=s.injury?112:155,nx=s.x+x*speed*dt,ny=s.y+y*speed*dt;if(walkable(nx,s.y))s.x=nx;if(walkable(s.x,ny))s.y=ny;if(Math.abs(x)+Math.abs(y)>.05)s.facing=x<-.1?-1:x>.1?1:s.facing||1;return n>.05}
 export function camera(s,w,h){return {x:clamp(s.x-w/2,0,Math.max(0,W-w)),y:clamp(s.y-h/2,0,Math.max(0,H-h))}}
-export function actors(s){return [...npcs.map(n=>({...n,...npcPos(n,s.time)})),...spots.filter(p=>p.id==='rest'||p.id==='gate'&&s.stage===3||p.id==='evidence'&&s.stage===4)]}
-export function target(s){let id=['ivo','mara','eli','gate','evidence','mara'][s.stage];return actors(s).find(a=>a.id===id)}
-export function nearest(s){return actors(s).map(a=>({...a,d:Math.hypot(a.x-s.x,a.y-s.y)})).filter(a=>a.d<66).sort((a,b)=>a.d-b.d)[0]}
+export function actors(s){let step=taskStep(s);return [...npcs.map(n=>({...n,...npcPos(n,s.time)})),...spots.filter(p=>p.id==='rest'||p.id==='gate'&&s.stage===3||p.id==='evidence'&&s.stage===4),...(step&&Number.isFinite(step.x)?[step]:[])]}
+export function target(s){let step=taskStep(s),id=step?.id||['ivo','mara','eli','gate','evidence','mara'][s.stage];let a=actors(s).find(a=>a.id===id);return a&&step?{...a,name:step.name}:a}
+export function nearest(s){return actors(s).map(a=>({...a,d:Math.hypot(a.x-s.x,a.y-s.y)})).filter(a=>a.d<66).sort((a,b)=>Number(b.id===target(s)?.id)-Number(a.id===target(s)?.id)||a.d-b.d)[0]}
 const rand=i=>{let n=Math.sin(i*127.1+31.7)*43758.5453;return n-Math.floor(n)};
 function rect(c,x,y,w,h,color){c.fillStyle=color;c.fillRect(x,y,w,h)}
 function line(c,x,y,X,Y,color,width=1){c.strokeStyle=color;c.lineWidth=width;c.beginPath();c.moveTo(x,y);c.lineTo(X,Y);c.stroke()}
