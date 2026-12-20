@@ -15,3 +15,5 @@ Ivo → Mara → Eli → Depot → Abrechnung → Mara. Erledige begehbare Train
 
 ## Grenzen
 Nur South End, 3 aktive Skillzweige, 9 Talente. Die übrigen fünf Skills sind im Save modelliert. NPC-Routinen sind zeitabhängige Wegpunkte, noch kein autonomes soziales System. Die Depot-Anhörung, Fraktionen, komplexe Wirtschaft, Heists und übrige Viertel folgen später. Alte Text-RPG-Saves bleiben unverändert, werden nicht in die neue Welt importiert. WebAudio und Vibration abhängig vom Browser.
+
+Der direkte, automatisiert gesteuerte Weg bis zum Gate ohne Training benötigt 6,7 Sekunden reine Bewegung bzw. 17,1 simulierte Spielminuten inklusive Gesprächen. Das ist keine menschliche Spielzeitmessung. Der 15-Minuten-Zielwert des Vertical Slice ist noch nicht bestätigt; Umfang und Pacing müssen im echten Playtest bewertet werden. Der garantierte Ausweichweg funktioniert auch bei 0 Energie.
