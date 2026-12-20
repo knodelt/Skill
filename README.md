@@ -1,16 +1,15 @@
-# SKILL. — Ashford
+# SKILL. — Der Fall des Depots
 
-Version 0.3: animiertes, charaktergetriebenes Life-RPG. Der Talentbaum bleibt das Herz des Spiels; die Hauptansicht ist jetzt eine interaktive Szene statt eines Dashboards.
+Version 0.4: ein illustriertes, zusammenhängendes Story-RPG in Ashford. Ein Depot soll geräumt werden. Der Spieler entwickelt Fähigkeiten, um dieselbe Handlung auf unterschiedlichen Wegen zu beeinflussen.
 
-- Acht Fähigkeitszweige mit 40 Talentknoten, dauerhaften Spezialisierungen, zwei Startpunkten und XP-basierten weiteren Punkten.
-- Jedes neu gelernte Talent löst sofort eine passende Begegnung aus. Training führt ebenfalls zu Begegnungen.
-- Acht erste Begegnungen und acht Folgebegegnungen bei gewonnenem Vertrauen; Beziehungen wirken auf Erfolgschancen und Belohnungen.
-- Interaktive rundenbasierte Kämpfe mit angekündigten Angriffen, Angriff, Deckung, Ausweichen und Rückzug. Niederlagen können Verletzungen verursachen, die nachwirken.
-- Prozedural gezeichnete animierte Pixel-Stadt mit Regen/Nebel, Tageszeit, Figuren, Treffer- und Lernanimationen; kurze synthetische Soundeffekte.
-- Chronik und browserlokale Speicherung unter dem bisherigen Schlüssel. Die alte Karriere- und Stadtviertel-Listenoberfläche ist in dieser Version nicht zugänglich; vorhandene Daten bleiben erhalten.
+- Sieben verbundene Szenen und drei Enden; Beweise, Beziehungen, Zugang, Öffentlichkeit und Rettungsplan beeinflussen die Anhörung.
+- 40 Talentknoten in acht Zweigen mit dauerhaften Spezialisierungen. Lernen bleibt in der aktuellen Szene; gesperrte Storyoptionen führen zum passenden Talent. Vorbereitung erhöht Erfahrung.
+- Zwei kontextgebundene rundenbasierte Kämpfe mit Verletzungen und fortlaufender Handlung auch bei Niederlage; zwei interaktive Ermittlungsrätsel.
+- Neue Graphic-Novel-Oberfläche mit warmem Papier, dialogorientierter Typografie, handgezeichnet wirkenden prozeduralen Pixel-Szenen, Innenräumen, Regen und Figurenanimationen. Kein permanentes Statistik-Dashboard.
+- Bestehende Talente, XP, Geld und Verletzungen werden übernommen. Alte lose Begegnungen werden einmalig durch den Beginn der neuen Kampagne ersetzt.
 
-## Starten
+## Start
 `index.html` im Browser öffnen; Cloudflare Pages: Framework None, kein Build-Befehl, Ausgabeverzeichnis `.`.
 
-## Tests
-JS-Syntax und simulierte Spiellogik geprüft: alle acht Einstiegszweige, Startpunkte, Talent-Ausschlüsse, Kampfgewinn/Niederlage, Folgebegegnung, Verletzung und Erholung. Reale Browserdarstellung, Touchbedienung und Live-Deployment sind noch nicht verifiziert. Weitere Storyvarianten und Balance sind offen.
+## Teststand
+JavaScript-Syntax sowie simulierte komplette Kampf-/Technikroute, gewaltfreie Route, Basispfad und Verlustpfad geprüft. Alle drei Enden erreicht. Browserdarstellung, Touchbedienung und Live-Deployment nicht verifiziert. Die Kampagne ist ein erster abgeschlossener Handlungsbogen, noch keine endlose Simulation.
